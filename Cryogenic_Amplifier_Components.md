@@ -12,10 +12,16 @@ When choosing Off-shelComponents for Cryogenic coniditions there are many things
 |LMP7715MF/NOPB| 5 pins, SOIC 23| |
 |TLV3541IDVR| 5 pins, SOIC 23| |
 |LMH6624| 5 pins, SOIC 23| |
-|LMH6624MAX/NOPB| 8 pins, SOIC 8| |
+|LMH6624MAX/NOPB| 8 pins, SOIC 8| works at 77K |
 |AD823 |8pins, SOIC 8| |
 |OPA4350ua|14 pins, SOIC 14| |
 |LTC6248IMS#PBF|16 pins, 16 MSOP| |
+
+1) LMH6624:
+2) 
+3) AD823: at room temperature:
+   3V supply: sinus 1Vpp at midd supply->
+     output floors at 324mV, cieling at 2.1V
 
 1) LMH6624: This is a more generic amplifier, can be used with small signals.
 2) LMP7721: This amplifier has incredibly high input impedance with around 3fA parasitic input current. It can be used for any kind of sensitive current measurment
